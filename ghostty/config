@@ -1,0 +1,54 @@
+# Final Getsuga theme for Ghostty
+# Docs: https://ghostty.org/docs/config   Reload: cmd+shift+,
+
+# Font (Nerd Font = icons)
+font-family = JetBrainsMono Nerd Font Mono
+font-size = 15
+font-thicken = true
+adjust-cell-height = 15%
+
+# Theme (Tokyo Night Moon colours on near-black, in themes/Final Getsuga)
+theme = Final Getsuga
+background-opacity = 0.88
+background-blur = 20
+
+# Background picture. Use your own by changing this path.
+background-image = ~/.config/ghostty/ichigo.jpg
+background-image-fit = cover
+background-image-position = center
+background-image-opacity = 0.45
+
+# Smooth transitions between tabs, splits and the drop-down terminal
+custom-shader = ~/.config/ghostty/focus-fade.glsl
+quick-terminal-animation-duration = 0.25
+unfocused-split-opacity = 0.8
+
+# Window
+window-padding-x = 14
+window-padding-y = 10
+window-padding-balance = true
+window-width = 120
+window-height = 36
+window-save-state = always
+macos-titlebar-style = tabs
+
+# Cursor and mouse
+cursor-style = bar
+cursor-style-blink = true
+mouse-hide-while-typing = true
+
+# Behaviour
+shell-integration-features = ssh-env,ssh-terminfo
+copy-on-select = clipboard
+clipboard-paste-protection = true
+macos-option-as-alt = left
+scrollback-limit = 50000000
+
+# Keys
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = cmd+shift+enter=toggle_split_zoom
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+
+# Written by `install.sh --shell`; the ? means it is fine if it does not exist
+config-file = ?shell.conf
