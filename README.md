@@ -88,3 +88,7 @@ Copy your `config.backup-<date>` back over `~/.config/ghostty/config`, or delete
 
 - Colours: [Tokyo Night](https://github.com/folke/tokyonight.nvim) (Moon) by folke
 - *Bleach* and its characters belong to Tite Kubo and their publishers. This is an unofficial fan project. I didn't make the background picture; if it's yours, open an issue and I'll credit or remove it.
+
+## License
+
+Free for everyone to use, change and share under the [MIT License](LICENSE). The one exception is the background picture, `ghostty/ichigo.jpg`, which belongs to its owners and isn't covered by that license.
