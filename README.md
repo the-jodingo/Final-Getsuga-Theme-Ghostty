@@ -2,9 +2,9 @@
 
 A dark [Ghostty](https://ghostty.org) theme inspired by Ichigo's Final Getsuga Tensho in *Bleach*: Tokyo Night Moon colours on near-black, see-through blur, and a soft fade when you switch tabs or splits.
 
-![The theme's background picture](ghostty/ichigo.jpg)
+![Ghostty with the Final Getsuga theme and the matching prompt](screenshots/startup.png)
 
-*This is the background picture. In the terminal it is dimmed to 45% so text stays readable.*
+*Shown with the optional shell setup (`./install.sh --shell`), which adds the coloured prompt.*
 
 ## Install on a Mac
 
@@ -91,4 +91,4 @@ Copy your `config.backup-<date>` back over `~/.config/ghostty/config`, or delete
 
 ## License
 
-Free for everyone to use, change and share under the [MIT License](LICENSE). The one exception is the background picture, `ghostty/ichigo.jpg`, which belongs to its owners and isn't covered by that license.
+Free for everyone to use, change and share under the [MIT License](LICENSE). The one exception is the background picture, `ghostty/ichigo.jpg` (also visible in the screenshots), which belongs to its owners and isn't covered by that license.
